@@ -1,0 +1,10 @@
+CREATE DATABASE ajax_crud;
+
+USE ajax_crud;
+
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    image VARCHAR(255) DEFAULT NULL
+);
